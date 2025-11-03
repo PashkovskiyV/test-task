@@ -1,0 +1,92 @@
+.post-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #FAF7F2;
+    border: 1px solid #D7C6B6;
+    padding: 17px 17px 35px 17px;
+
+    &:hover {
+
+        .blog-card__thumb img {
+            transform: translateY(-40px);
+            transition: all 0.3s ease-in-out;
+        }
+    }
+
+
+    .blog-card {
+
+        &__thumb {
+            overflow: hidden;
+            position: relative;
+            width: 100%;
+            height: auto;
+            max-width: 311px;
+            max-height: 335px;
+            margin-bottom: 35px;
+
+            img {
+                position: relative;
+                width: 100%;
+                height: auto;
+                object-fit: cover;
+                z-index: 2;
+                transition: all 0.3s ease-in-out;
+            }
+
+            a {
+                display: inline-block;
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                margin: auto;
+                font-family: 'TheAcresSans', serif;
+                font-size: 9px;
+                font-weight: 400;
+                line-height: 20px;
+                color: $primary_black;
+                text-transform: uppercase;
+                text-align: center;
+                text-decoration: none;
+                background-color: #FAF7F2;
+                padding: 10px 0;
+                border-bottom: 1px solid #EEDFD6;
+                transition: all 0.3s ease-in-out;
+                z-index: 1;
+            }
+        }
+
+        &__content {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        &__category {
+
+            .cat-item {
+                font-family: 'SweetSansPro', sans-serif;
+                font-weight: 400;
+                font-size: 12px;
+                line-height: 100%;
+                text-transform: capitalize;
+                letter-spacing: 0%;
+            }
+        }
+
+        &__title {
+            font-family: 'TheAcresSans', serif;
+            font-size: 11px;
+            font-weight: 400;
+            line-height: 20px;
+            color: $primary_black;
+            text-transform: uppercase;
+            margin-bottom: 0;
+        }
+    }
+
+    
+
+    
+}

@@ -1,0 +1,77 @@
+.test-page {
+    padding: 80px 0;
+
+    h1 {
+        margin-bottom: 35px;
+        text-align: center;
+    }
+}
+
+
+.buttons-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-bottom: 70px;
+    // padding-bottom: 3px;
+    border-bottom: 1px solid #E5DBCE;
+}
+
+.button-item {
+    font-family: 'TheAcresSans', sans-serif;
+    font-size: 10px;
+    font-weight: 400;
+    line-height: 100%;
+    color: $primary_black;
+    cursor: pointer;
+    padding-bottom: 10px;
+    text-transform: uppercase;
+    transition: all 0.3s ease-in-out;
+    position: relative;
+
+    &::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        margin: auto;
+        width: 0;
+        height: 3px;
+        background-color: #CAB39F;
+        transition: all 0.3s ease-in-out;
+    }
+
+    &.active,
+    &:hover {
+        &::after {
+            width: 100%;
+        }
+    }
+}
+
+.blogs-inner {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 31px;
+    row-gap: 50px;
+    margin-bottom: 90px;
+}
+
+.load-more {
+    text-align: center;
+
+    .link-btn {
+        font-family: 'TheAcresSans', sans-serif;
+        font-size: 10px;
+        font-weight: 400;
+        line-height: 20px;
+        color: #8B9075;
+        text-transform: uppercase;
+        text-decoration: none;
+        border-bottom: 2px solid #8B9075;
+        padding-bottom: 3px;
+        transition: all 0.3s ease-in-out;
+    }
+    
+}

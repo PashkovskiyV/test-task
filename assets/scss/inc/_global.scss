@@ -1,0 +1,22 @@
+body {
+    font-family: 'SweetSansProRegular', sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: $primary_black;
+    background-color: $bg_color;
+}
+
+.container {
+    width: 100%;
+    max-width: 1097px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+h1 {
+    font-family: 'Al_Bizantheum', serif;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 100%;
+}
+
